@@ -1,6 +1,7 @@
 # House Price Prediction
+This is my First ever ML project 
 
-A Lasso regression pipeline and minimal black-and-white Streamlit app that estimates house sale prices using the Ames Housing dataset (`train.csv` — 1,460 home sales in Ames, Iowa from 2006–2010).
+A Lasso regression pipeline and minimal app that estimates house sale prices using the Ames Housing dataset (`train.csv` — 1,460 home sales in Ames, Iowa from 2006–2010).
 
 ## Project Structure
 
